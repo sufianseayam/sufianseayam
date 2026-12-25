@@ -36,7 +36,6 @@ Don't just learn technologies. Build things that solve problems.
 
 ## 📊 GitHub Stats
 
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=donut&langs_count=20&theme=tokyonight)
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sufianseayam&show_icons=true&theme=radical)
 
